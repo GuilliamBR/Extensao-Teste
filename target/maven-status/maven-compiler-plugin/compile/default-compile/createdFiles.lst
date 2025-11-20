@@ -1,0 +1,5 @@
+com\mycompany\projetoextendiarista\ClienteDAO.class
+com\mycompany\projetoextendiarista\ConnectionFactory.class
+com\mycompany\projetoextendiarista\ListarClientesServlet.class
+com\mycompany\projetoextendiarista\CadastrarClienteServlet.class
+com\mycompany\projetoextendiarista\Cliente.class
